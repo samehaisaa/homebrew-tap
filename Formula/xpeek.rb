@@ -1,26 +1,26 @@
 class Xpeek < Formula
   desc "Inspect, check, slice and diff ML checkpoints and datasets without Python"
   homepage "https://github.com/samehaisaa/xpeek"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/samehaisaa/xpeek/releases/download/v0.1.0/xpeek-aarch64-apple-darwin.tgz"
-      sha256 "575953782a89437130ad294f1613a73f40160a847a6dc79ad3024a11c7b549a2"
+      url "https://github.com/samehaisaa/xpeek/releases/download/v0.2.0/xpeek-aarch64-apple-darwin.tgz"
+      sha256 "192a2f3a18a352e6b6f59c36e2dec279dc8330747f2dbb77bdb0226ad3864f43"
     else
-      url "https://github.com/samehaisaa/xpeek/releases/download/v0.1.0/xpeek-x86_64-apple-darwin.tgz"
-      sha256 "8c61d8d216628c486ce4274fe474de8b32fa1fd55cab314c5a8637d87b4fb440"
+      url "https://github.com/samehaisaa/xpeek/releases/download/v0.2.0/xpeek-x86_64-apple-darwin.tgz"
+      sha256 "d1e3a73dab16ccaefd2bae30d7fb805ec5f470960e2529114d921b81f9427766"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/samehaisaa/xpeek/releases/download/v0.1.0/xpeek-aarch64-unknown-linux-gnu.tgz"
-      sha256 "7b071058a928cf5ac145ba5028a2f7aa7e5d3fd6d237557b7deca676f11c0f86"
+      url "https://github.com/samehaisaa/xpeek/releases/download/v0.2.0/xpeek-aarch64-unknown-linux-gnu.tgz"
+      sha256 "7bacf90a26093e85605f409c017a9612df7ca3472f417b9820ffcc55b162c9c6"
     else
-      url "https://github.com/samehaisaa/xpeek/releases/download/v0.1.0/xpeek-x86_64-unknown-linux-gnu.tgz"
-      sha256 "3e4fec8efdc2e5a280638d08fa658fd61842997466f36b58a9609f284f9ee083"
+      url "https://github.com/samehaisaa/xpeek/releases/download/v0.2.0/xpeek-x86_64-unknown-linux-gnu.tgz"
+      sha256 "8dd324c817c78a6725551c6cc80546064553be6de5a95a5fc5f34daf11e5547d"
     end
   end
 
